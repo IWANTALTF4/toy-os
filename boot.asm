@@ -31,7 +31,7 @@ start:
     mov bx, 0x1000          ; 目标地址 = 0x0000:0x1000
 
     mov ah, 0x02            ; BIOS 功能号：读扇区
-    mov al, 1               ; 读 1 个扇区（512 字节）
+    mov al, 4               ; 读 3 个扇区（512 字节）
     mov ch, 0x00            ; 柱面 0
     mov dh, 0x00            ; 磁头 0
     mov cl, 0x02            ; 从第 2 扇区开始（第 1 扇区是 boot 自己）

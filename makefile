@@ -12,7 +12,8 @@ LD = i686-elf-ld
 NASM = nasm
 QEMU = qemu-system-i386
 
-CXXFLAGS = -m32 -ffreestanding -fno-stack-protector -fno-rtti -fno-exceptions -Wall -O2
+CXXFLAGS = -m32 -ffreestanding -fno-stack-protector -fno-rtti -fno-exceptions -Wall -O2 \
+           -mno-80387 -mno-fp-ret-in-387
 LDFLAGS = -m elf_i386 -T linker.ld
 
 BOOT_BIN   = boot.bin
